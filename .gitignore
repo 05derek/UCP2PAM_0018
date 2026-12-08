@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 *.iml
 .gradle
 /local.properties
@@ -13,3 +14,9 @@
 .externalNativeBuild
 .cxx
 local.properties
+=======
+/node_modules
+.vercel
+.env*.local
+.env
+>>>>>>> 81bd1f9a3a448b60f0e6ff1fce6428760d075f1a
