@@ -68,9 +68,10 @@ JWT_SECRET=rahasia_super_aman
 2. Pastikan emulator sudah menyala.
 3. PENTING (Koneksi 127.0.0.1): Karena aplikasi menggunakan BASE_URL = "http://127.0.0.1:3000/", buka terminal di Android Studio dan jalankan perintah port-forwarding agar emulator bisa terhubung ke server lokal:
 
-
+```bash
 adb reverse tcp:3000 tcp:3000
 
+```
 4. Klik Run (Play Hijau) di Android Studio untuk menginstal aplikasi.
 
 ---
